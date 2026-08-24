@@ -1,0 +1,206 @@
+* {
+  margin: 0;
+  padding: 0;
+  box-sizing: border-box;
+}
+
+body {
+  font-family: Arial, sans-serif;
+  background: #111b21;
+  color: white;
+}
+
+.app {
+  width: 100%;
+  max-width: 600px;
+  height: 100vh;
+  margin: auto;
+  background: #0b141a;
+  position: relative;
+  overflow: hidden;
+}
+
+/* TOP BAR */
+
+.topbar {
+  height: 70px;
+  background: #202c33;
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  padding: 10px 15px;
+}
+
+.profile {
+  display: flex;
+  align-items: center;
+  gap: 10px;
+}
+
+.avatar {
+  width: 45px;
+  height: 45px;
+  background: #25d366;
+  border-radius: 50%;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  font-size: 22px;
+  font-weight: bold;
+}
+
+.profile h2 {
+  font-size: 18px;
+}
+
+.profile span {
+  color: #aebac1;
+  font-size: 13px;
+}
+
+.icons {
+  display: flex;
+  gap: 5px;
+}
+
+.icons button {
+  background: none;
+  border: none;
+  color: white;
+  font-size: 20px;
+  padding: 8px;
+}
+
+/* CHAT */
+
+.chat {
+  height: calc(100vh - 130px);
+  padding: 20px 12px 80px;
+  overflow-y: auto;
+
+  background:
+    radial-gradient(circle at center, #17252d 0%, #0b141a 70%);
+}
+
+.date {
+  width: fit-content;
+  margin: auto;
+  background: #182229;
+  color: #8696a0;
+  padding: 6px 12px;
+  border-radius: 8px;
+  font-size: 11px;
+}
+
+/* MESSAGES */
+
+.message {
+  max-width: 75%;
+  padding: 10px 12px;
+  margin-top: 15px;
+  border-radius: 9px;
+  font-size: 15px;
+  position: relative;
+  animation: messageIn .3s ease;
+}
+
+.message small {
+  font-size: 10px;
+  color: #8696a0;
+  margin-left: 8px;
+}
+
+.received {
+  background: #202c33;
+  align-self: flex-start;
+  margin-right: auto;
+}
+
+.sent {
+  background: #005c4b;
+  margin-left: auto;
+}
+
+/* INPUT */
+
+.input-area {
+  position: absolute;
+  bottom: 55px;
+  left: 0;
+  width: 100%;
+  height: 60px;
+  background: #202c33;
+  display: flex;
+  align-items: center;
+  gap: 8px;
+  padding: 8px;
+}
+
+.input-area input {
+  flex: 1;
+  height: 45px;
+  border: none;
+  outline: none;
+  border-radius: 25px;
+  padding: 0 18px;
+  background: #2a3942;
+  color: white;
+  font-size: 15px;
+}
+
+.input-area button {
+  border: none;
+  background: none;
+  font-size: 22px;
+  cursor: pointer;
+}
+
+.mic {
+  width: 45px;
+  height: 45px;
+  background: #25d366 !important;
+  border-radius: 50%;
+}
+
+/* BOTTOM NAV */
+
+.bottom-nav {
+  position: absolute;
+  bottom: 0;
+  width: 100%;
+  height: 55px;
+  background: #202c33;
+  display: flex;
+  justify-content: space-around;
+}
+
+.bottom-nav button {
+  border: none;
+  background: none;
+  color: #aebac1;
+  font-size: 18px;
+}
+
+.bottom-nav span {
+  display: block;
+  font-size: 10px;
+  margin-top: 3px;
+}
+
+.bottom-nav button:hover {
+  color: #25d366;
+}
+
+/* ANIMATION */
+
+@keyframes messageIn {
+  from {
+    opacity: 0;
+    transform: translateY(15px);
+  }
+
+  to {
+    opacity: 1;
+    transform: translateY(0);
+  }
+}
