@@ -1,0 +1,101 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+
+  <title>Hana Chat</title>
+
+  <link rel="stylesheet" href="style.css">
+</head>
+
+<body>
+
+  <div class="app">
+
+    <!-- TOP BAR -->
+    <header class="topbar">
+      <div class="profile">
+        <div class="avatar">H</div>
+
+        <div>
+          <h2>Hana</h2>
+          <span>online</span>
+        </div>
+      </div>
+
+      <div class="icons">
+        <button>📹</button>
+        <button>📞</button>
+        <button>⋮</button>
+      </div>
+    </header>
+
+    <!-- CHAT AREA -->
+    <main class="chat">
+
+      <div class="date">TODAY</div>
+
+      <div class="message received">
+        Hey 👋
+        <small>12:40</small>
+      </div>
+
+      <div class="message sent">
+        Hey! How are you? 😊
+        <small>12:41 ✓✓</small>
+      </div>
+
+      <div class="message received">
+        I'm good! Welcome to Hana Chat 💚
+        <small>12:41</small>
+      </div>
+
+    </main>
+
+    <!-- MESSAGE INPUT -->
+    <div class="input-area">
+
+      <button class="emoji">😊</button>
+
+      <input
+        type="text"
+        id="messageInput"
+        placeholder="Type a message..."
+      >
+
+      <button class="mic" onclick="sendMessage()">🎤</button>
+
+    </div>
+
+    <!-- BOTTOM NAVIGATION -->
+    <nav class="bottom-nav">
+
+      <button onclick="showPage('chats')">
+        💬
+        <span>Chats</span>
+      </button>
+
+      <button onclick="showPage('updates')">
+        🔄
+        <span>Updates</span>
+      </button>
+
+      <button onclick="showPage('communities')">
+        👥
+        <span>Communities</span>
+      </button>
+
+      <button onclick="showPage('calls')">
+        📞
+        <span>Calls</span>
+      </button>
+
+    </nav>
+
+  </div>
+
+  <script src="script.js"></script>
+
+</body>
+</html>
